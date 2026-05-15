@@ -1,0 +1,1 @@
+# Pipeline-gitlab-ci-inventory-rest-war.ym
